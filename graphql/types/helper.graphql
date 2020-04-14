@@ -1,0 +1,7 @@
+type Token {
+  token: String!
+}
+
+type Status {
+  status: Boolean!
+}

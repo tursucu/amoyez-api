@@ -1,0 +1,9 @@
+type Mutation {
+  leagueV1(data: LeagueData!): Status
+}
+input LeagueData {
+  region: String!
+  tier: String!
+  division: String!
+  queue: String!
+}

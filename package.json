@@ -1,0 +1,39 @@
+{
+  "name": "api",
+  "version": "2.0.0",
+  "description": "report.gg backend API",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start:dev": "nodemon --ext js,graphql,env server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tursucu/reportGGapi.git"
+  },
+  "author": "Mehmet TURŞUCU",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/tursucu/reportGGapi/issues"
+  },
+  "homepage": "https://github.com/tursucu/reportGGapi#readme",
+  "dependencies": {
+    "apollo-server-express": "^2.12.0",
+    "bcryptjs": "^2.4.3",
+    "body-parser": "^1.19.0",
+    "cors": "^2.8.5",
+    "delay": "^4.3.0",
+    "dotenv": "^8.2.0",
+    "express": "^4.17.1",
+    "graphql": "^15.0.0",
+    "graphql-import": "^1.0.2",
+    "graphql-tools": "^4.0.7",
+    "http": "0.0.1-security",
+    "jsonwebtoken": "^8.5.1",
+    "mongoose": "^5.9.7",
+    "mongoose-int32": "^0.3.1",
+    "mongoose-long": "^0.2.1",
+    "node-fetch": "^2.6.0",
+    "nodemon": "^2.0.3"
+  }
+}

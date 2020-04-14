@@ -1,0 +1,24 @@
+directive @isAuthenticated on FIELD | FIELD_DEFINITION
+directive @hasRole(role: String) on FIELD | FIELD_DEFINITION
+type Query {
+  user: User!
+}
+type User{
+    status:Boolean!
+}
+
+type Mutation {
+  createUser(data: CreateUserInput!): Token!
+  signIn(data: SignInInput!): Token!
+}
+
+input CreateUserInput {
+  name: String!
+  email: String!
+  password: String!
+}
+
+input SignInInput {
+  email: String!
+  password: String!
+}

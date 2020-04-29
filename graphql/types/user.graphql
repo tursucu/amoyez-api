@@ -1,24 +1,30 @@
 directive @isAuthenticated on FIELD | FIELD_DEFINITION
 directive @hasRole(role: String) on FIELD | FIELD_DEFINITION
 type Query {
-  user: User!
+	user: Message
+	currentUser: User
 }
-type User{
-    status:Boolean!
+type User {
+	email: String!
+	name: String!
+	role: String!
+}
+type Message {
+	messages: String
 }
 
 type Mutation {
-  createUser(data: CreateUserInput!): Token!
-  signIn(data: SignInInput!): Token!
+	createUser(data: CreateUserInput!): Token!
+	signIn(data: SignInInput!): Token!
 }
 
 input CreateUserInput {
-  name: String!
-  email: String!
-  password: String!
+	name: String!
+	email: String!
+	password: String!
 }
 
 input SignInInput {
-  email: String!
-  password: String!
+	email: String!
+	password: String!
 }

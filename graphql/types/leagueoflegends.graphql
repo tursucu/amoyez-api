@@ -1,9 +1,17 @@
+directive @isAuthenticated on FIELD | FIELD_DEFINITION
+directive @hasRole(role: String) on FIELD | FIELD_DEFINITION
 type Mutation {
-  leagueV1(data: LeagueData!): Status
+	leagueV1(data: LeagueData!): Status @hasRole(role: "ADMIN")
+	summonerV1(data: Region!): Status
+	matchListV1(data: Region!): Status
 }
 input LeagueData {
-  region: String!
-  tier: String!
-  division: String!
-  queue: String!
+	region: String!
+	tier: String!
+	division: String!
+	queue: String!
+}
+
+input Region {
+	region: String!
 }
